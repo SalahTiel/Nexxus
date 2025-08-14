@@ -1,0 +1,142 @@
+@media screen and (min-width: 1280px){
+    header{
+        height: fit-content;
+        padding: 0.5rem 4vw;
+        transition: all 300ms;
+        background-color: #f5f5f5;
+    }
+    header.scrolled{
+        padding: 0.5rem;
+        margin-top: 1rem;
+        background-color: #ffffff52;
+        width: 90vw;
+        border-radius: 100px;
+        margin-inline: 5vw;
+        border: 1px solid #aaaaaa;
+
+    }
+    header .container{
+        height: fit-content;
+        border-radius: 100px;
+        background-color: #f5f5f5;
+    }
+    header.scrolled .container{
+        padding: 0.5rem;
+        background-color: #FFFFFF;
+    }
+    header .container .menu{
+        display: none;
+    }
+    header .container img.mobilelogo{
+        display: none;
+    }
+    header .container nav.desktop{
+        display: flex;
+        width: 100%;
+        gap: 1rem;
+        align-items: center;
+        justify-content: space-between;
+    }
+    header .container nav.desktop .links{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+    header .container nav.desktop a{
+        font: 400 1rem 'Poppins';
+        color: #000000;
+    }
+    header .container nav.desktop a.selected{
+        color: #FF2A5A;;
+    }
+    header .container nav.desktop a:hover{
+        color: #FF2A5A;
+        transition: all 300ms;
+    }
+    header .container nav.desktop .buttons{
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    header .container nav.desktop .buttons a{
+        padding: 1rem;
+        border-radius: 100px;
+        font: 500 1rem 'Poppins';
+        color: #FF2A5A;
+        border: 1px solid #FF2A5A;
+    }
+    header .container nav.desktop .buttons a:last-child{
+        color: #FFFFFF;
+        background-color: #00235f;
+        border-color: #00235f
+    }
+    header .container nav.desktop .buttons a:hover{
+        color: #FFFFFF;
+        border-color: #FF2A5A;
+        background-color: #FF2A5A;
+        transition: all 300ms; 
+    }
+
+
+
+    section.home{
+        margin-top: 0;
+        height: 100vh;
+        gap: 5vw;
+        display: flex;
+        align-items: center;
+        padding-inline: 4vw;
+    }
+    section.home .text{
+        width: 50%;
+    }
+    section.home .text h1{
+        font-size: 3rem;
+    }
+    section.home .text h1 span{
+        background: linear-gradient(to top, #ff5f84 35%, transparent 10%);
+    }
+    section.home .text p.subtitle{
+        font-size: 1.2rem;
+    }
+    section.home .text a{
+        width: fit-content;
+        font-size: 1rem;
+    }
+    section.home img{
+       width: 50%;
+        height: fit-content;
+    }
+
+
+
+    section.about p{
+        font-size: 2.2rem;
+        width: 80%;
+    }
+    section.about p img{
+        width: 3.8rem;
+    }
+
+
+
+    section.about-numbers .numbers{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+    section.about-numbers .numbers .itens{
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+    }
+}
+
+
+
+
+@media screen and (min-width: 1920px){
+    section.home{
+        
+    }
+}
